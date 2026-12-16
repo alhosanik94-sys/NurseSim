@@ -38,7 +38,7 @@ The initial prototype focuses on an anaphylaxis emergency scenario.
 Students review the patient information, assess the clinical situation, make decisions, and receive explanations based on their answers.
 
 **Interactive Prototype:**  
-[[Add Figma Prototype Link Here]](https://www.figma.com/proto/bPddv9aVs3evAINtQQj9Sl/NurseSim-%E2%80%93-Learn-Before-You-Care?node-id=2-11&p=f&t=5vWVeKyOMp8br0cV-1&scaling=scale-down-width&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A11&show-proto-sidebar=1)
+(https://www.figma.com/proto/bPddv9aVs3evAINtQQj9Sl/NurseSim-%E2%80%93-Learn-Before-You-Care?node-id=2-11&p=f&t=5vWVeKyOMp8br0cV-1&scaling=scale-down-width&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A11&show-proto-sidebar=1)
 
 ## 6. User Testing
 
@@ -69,7 +69,7 @@ The prototype was tested by two users who reviewed the simulation experience and
 - Provide progress tracking across multiple simulations.
 
 **User Testing Video:**  
-[Watch Tester Feedback Video](https://drive.google.com/file/d/1tcbdqKkmAbl81bvtIE8Dvj8Gc2Hueeca/view?usp=sharing)
+https://drive.google.com/file/d/18RmnzCgTnSeiHBbDeTRi69cEq3fAkR9B/view?usp=sharing
 
 ## 7. Preliminary Survey Findings
 
