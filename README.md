@@ -40,6 +40,8 @@ Students review the patient information, assess the clinical situation, make dec
 **Interactive Prototype:**  
 (https://www.figma.com/proto/bPddv9aVs3evAINtQQj9Sl/NurseSim-%E2%80%93-Learn-Before-You-Care?node-id=2-11&p=f&t=5vWVeKyOMp8br0cV-1&scaling=scale-down-width&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A11&show-proto-sidebar=1)
 
+[View Prototype Screenshots (PDF)](screenshots/NurseSim_Screenshots.pdf)
+
 ## 6. User Testing
 
 The prototype was tested by two users who reviewed the simulation experience and provided feedback.
