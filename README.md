@@ -42,6 +42,8 @@ Students review the patient information, assess the clinical situation, make dec
 
 [View Prototype Screenshots (PDF)](screenshots/NurseSim_Screenshots.pdf)
 
+[View Project Description](NurseSim_Project_Description_Revised.docx)
+
 ## 6. User Testing
 
 The prototype was tested by two users who reviewed the simulation experience and provided feedback.
