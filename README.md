@@ -40,8 +40,10 @@ Students review the patient information, assess the clinical situation, make dec
 **Interactive Prototype:**  
 (https://www.figma.com/proto/bPddv9aVs3evAINtQQj9Sl/NurseSim-%E2%80%93-Learn-Before-You-Care?node-id=2-11&p=f&t=5vWVeKyOMp8br0cV-1&scaling=scale-down-width&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A11&show-proto-sidebar=1)
 
+**Project Screenshots:**  
 [View Prototype Screenshots (PDF)](screenshots/NurseSim_Screenshots.pdf)
 
+**Project Description:**  
 [View NurseSim Project Description (PDF)](screenshots/NurseSim_Project_Description.pdf)
 
 ## 6. User Testing
@@ -77,14 +79,31 @@ https://drive.google.com/file/d/18RmnzCgTnSeiHBbDeTRi69cEq3fAkR9B/view?usp=shari
 
 ## 7. Preliminary Survey Findings
 
-An initial survey received 8 responses from nursing students.
+An initial survey collected **46 responses from nursing students** across different academic years.
 
-Key findings:
+The survey explored students' clinical confidence, practical training opportunities, emergency preparedness, and perceptions of virtual patient simulation.
 
-- 75% reported not feeling confident applying theoretical knowledge in clinical situations.
-- 87.5% reported insufficient opportunities to practice clinical skills.
-- 75% considered virtual patient simulation very useful.
-- 62.5% reported often experiencing difficulty with clinical decision-making.
+**Key Findings:**
+
+- 52.2% reported not feeling confident when applying theoretical knowledge in clinical practice.
+- 67.4% reported always or often experiencing difficulty making clinical decisions during patient scenarios.
+- 58.7% reported not feeling adequately prepared to respond to emergency situations.
+- 73.9% reported not having enough opportunities to practice clinical scenarios before dealing with real patients.
+- 54.3% considered virtual patient simulation very useful for nursing education.
+- 54.3% said they would definitely use a platform that allows virtual patient assessment, vital signs interpretation, nursing decisions, and educational feedback.
+
+**Most Challenging Clinical Skills:**
+
+- Recognizing emergency conditions: 43.5%.
+- Prioritizing nursing interventions: 41.3%.
+- Interpreting vital signs: 39.1%.
+- Patient assessment: 37%.
+- Clinical decision-making: 30.4%.
+- Patient communication: 30.4%.
+
+These preliminary findings highlight the need for more accessible opportunities to practice realistic clinical scenarios and strengthen nursing students' clinical reasoning and decision-making skills.
+
+*Note: Percentages are based on 46 survey responses. Multiple selections were allowed for the clinical skills question.*
 
 These findings are preliminary and based on 8 responses.
 
