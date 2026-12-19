@@ -42,7 +42,7 @@ Students review the patient information, assess the clinical situation, make dec
 
 [View Prototype Screenshots (PDF)](screenshots/NurseSim_Screenshots.pdf)
 
-[View NurseSim Project Description (PDF)](NurseSim_Project_Description.pdf)
+[View NurseSim Project Description (PDF)](screenshots/NurseSim_Project_Description.pdf)
 
 ## 6. User Testing
 
