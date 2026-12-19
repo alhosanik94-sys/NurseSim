@@ -41,7 +41,7 @@ Students review the patient information, assess the clinical situation, make dec
 (https://www.figma.com/proto/bPddv9aVs3evAINtQQj9Sl/NurseSim-%E2%80%93-Learn-Before-You-Care?node-id=2-11&p=f&t=5vWVeKyOMp8br0cV-1&scaling=scale-down-width&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A11&show-proto-sidebar=1)
 
 **Project Screenshots:**  
-[View Prototype Screenshots (PDF)](NurseSim_Updated_Website_Screenshots_Corrected.pdf)
+[View Updated Website Screenshots (PDF)](screenshots/NurseSim_Updated_Website_Screenshots_Corrected.pdf)
 
 **Project Description:**  
 [View NurseSim Project Description (PDF)](screenshots/NurseSim_Project_Description.pdf)
